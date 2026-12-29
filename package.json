@@ -1,0 +1,59 @@
+{
+  "name": "@clansty/lucky-lillia-plugin-getfileurl",
+  "version": "0.1.0",
+  "description": "获取 QQ 文件、图片、视频直链的 LuckyLilliaBot 插件",
+  "author": "Clansty <i@gao4.pw>",
+  "license": "MIT",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": {
+      "development": "./src/index.ts",
+      "default": "./lib/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=22.15"
+  },
+  "keywords": [
+    "luckylillia-plugin",
+    "getfileurl"
+  ],
+  "scripts": {
+    "build": "tsc -p .",
+    "dev": "tsc -p . --watch",
+    "test": "vitest run",
+    "prepack": "npm run build"
+  },
+  "peerDependencies": {
+    "@luckylillia-dev/plugin-sdk": "^1.3.0"
+  },
+  "devDependencies": {
+    "@cordisjs/http": "2.0.0-rc.1",
+    "@cordisjs/timer": "2.0.0-rc.1",
+    "@luckylillia-dev/plugin-sdk": "^1.3.3",
+    "@satorijs/element": "^3.2.0",
+    "@satorijs/protocol": "^1.7.0",
+    "cordis": "4.0.0-rc.15",
+    "schemastery": "^3.18.0",
+    "typescript": "^7.0.2",
+    "vitest": "^4.1.11"
+  },
+  "llbot": {
+    "title": "GetFileUrl",
+    "description": "回复消息发送 /geturl 获取文件、图片或视频直链，私聊收到文件时自动回复直链",
+    "category": "tool",
+    "icon": "file-text",
+    "service": {
+      "required": [
+        "bots",
+        "commands"
+      ]
+    }
+  }
+}
