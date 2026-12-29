@@ -4,6 +4,10 @@
   "description": "获取 QQ 文件、图片、视频直链的 LuckyLilliaBot 插件",
   "author": "Clansty <i@gao4.pw>",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/clansty/lucky-lillia-plugin-getfileurl.git"
+  },
   "type": "module",
   "main": "lib/index.js",
   "exports": {
